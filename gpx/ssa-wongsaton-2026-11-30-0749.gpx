@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SSA live_bridge position log" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>SSA Wongsaton 30 Nov 2026 morning</name>
+    <desc>Real positions posted to CalTopo by live_bridge.py, 30 Nov 2026 07:49-08:15 ICT (27 fixes).</desc>
+    <time>2026-11-30T00:49:33Z</time>
+  </metadata>
+  <trk><name>SSA Wongsaton 30 Nov 2026 morning part 1</name><trkseg>
+    <trkpt lat="13.700913" lon="100.675840"><ele>12</ele><time>2026-11-30T00:49:33Z</time></trkpt>
+    <trkpt lat="13.700922" lon="100.675789"><ele>12</ele><time>2026-11-30T00:50:33Z</time></trkpt>
+    <trkpt lat="13.700865" lon="100.675772"><ele>25</ele><time>2026-11-30T00:51:34Z</time></trkpt>
+    <trkpt lat="13.700917" lon="100.675756"><ele>13</ele><time>2026-11-30T00:52:35Z</time></trkpt>
+    <trkpt lat="13.700953" lon="100.675683"><ele>12</ele><time>2026-11-30T00:53:35Z</time></trkpt>
+    <trkpt lat="13.700816" lon="100.675950"><ele>19</ele><time>2026-11-30T00:54:36Z</time></trkpt>
+    <trkpt lat="13.700835" lon="100.675997"><ele>11</ele><time>2026-11-30T00:55:37Z</time></trkpt>
+    <trkpt lat="13.700952" lon="100.675705"><ele>8</ele><time>2026-11-30T00:56:37Z</time></trkpt>
+    <trkpt lat="13.701018" lon="100.675694"><ele>10</ele><time>2026-11-30T00:57:38Z</time></trkpt>
+    <trkpt lat="13.700852" lon="100.675865"><ele>17</ele><time>2026-11-30T00:58:38Z</time></trkpt>
+    <trkpt lat="13.700784" lon="100.675873"><ele>22</ele><time>2026-11-30T00:59:39Z</time></trkpt>
+    <trkpt lat="13.700821" lon="100.675789"><ele>26</ele><time>2026-11-30T01:00:40Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:01:40Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:02:41Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:03:42Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:04:42Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:05:43Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:06:44Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:07:44Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:08:45Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:09:45Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:10:46Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:11:47Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:12:47Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:13:48Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:14:49Z</time></trkpt>
+    <trkpt lat="13.700799" lon="100.675889"><ele>11</ele><time>2026-11-30T01:15:49Z</time></trkpt>
+  </trkseg></trk>
+</gpx>

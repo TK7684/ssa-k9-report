@@ -40,6 +40,12 @@
   .note b{color:var(--ink)}
   footer{margin-top:36px;color:var(--sub);font-size:13.5px;text-align:center}
   .ans{font-size:15.5px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:13px}
+  a.dl{color:var(--blue);text-decoration:none;font-weight:600}
+  a.dl:hover{text-decoration:underline}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--sub)}
   figure{margin:16px 0 6px}
   figure img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
   figcaption{color:var(--sub);font-size:13.5px;margin-top:8px;line-height:1.6}
@@ -97,6 +103,40 @@
       <li><b>ดูเส้นทางย้อนหลังหลังจบงาน</b> ใช้แอป Meshtastic บนมือถือ (เวอร์ชัน 2.8.1 ขึ้นไป) กดส่งออกเป็นไฟล์ GPX แล้วโยนเข้า CalTopo ได้เส้นทางเต็มของหมาแต่ละตัว ฟรี ไม่ต้องมีคอม ไม่ต้องซื้ออุปกรณ์เพิ่ม</li>
       <li>ข้อจำกัดที่ต้องรู้: เส้นทางเก็บในแอป ไม่ใช่ในเครื่องวิทยุ ถ้าเครื่องหลุดการเชื่อมต่อนานเกินกว่าจะส่งถึงกันตำแหน่งช่วงนั้นจะไม่ถูกเก็บ</li>
     </ul>
+  </div>
+</div>
+
+<h2>ไฟล์บันทึกเส้นทางจริง (ดาวน์โหลด GPX)</h2>
+
+<div class="card">
+  <div class="ans">ทุกจุดในไฟล์นี้คือพิกัดที่เครื่องส่งเข้า CalTopo จริง มีเวลาและความสูงกำกับ ไม่ได้วาดขึ้นใหม่ เอาไฟล์ไปเปิดใน CalTopo, Google Earth หรือ gpx.studio ก็เห็นเส้นทางทันที</div>
+  <table>
+    <thead>
+      <tr><th>ไฟล์</th><th>จุด</th><th>ช่วงเวลา (ไทย)</th><th>ระยะที่เดิน</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="dl" href="gpx/ssa-wongsaton-2026-11-30-0749.gpx" download>รอบเช้า 30 พ.ย.</a></td>
+        <td>27</td>
+        <td>07:49 ถึง 08:16</td>
+        <td>162 เมตร</td>
+      </tr>
+      <tr>
+        <td><a class="dl" href="gpx/ssa-wongsaton-2026-11-30-1354.gpx" download>รอบบ่าย 30 พ.ย.</a></td>
+        <td>42</td>
+        <td>13:54 ถึง 14:36</td>
+        <td>385 เมตร</td>
+      </tr>
+      <tr>
+        <td><a class="dl" href="gpx/ssa-wongsaton-2026-11-30-all.gpx" download>รวมทั้งวัน 30 พ.ย.</a></td>
+        <td>69</td>
+        <td>07:49 ถึง 14:36</td>
+        <td>สองช่วงแยกกัน</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="note" style="margin-top:14px">
+    <b>ทำไมวันอื่นไม่มีไฟล์:</b> วันที่ขับรถออกนอกเมือง 2 ชั่วโมง ไม่มีจุดใหม่เข้ามาเลยเพราะอยู่นอกระยะวิทยุ จึงไม่มีไฟล์ของวันนั้น ระบบเก็บเฉพาะพิกัดที่ได้รับจริง ไม่เติมข้อมูลเอง
   </div>
 </div>
 
