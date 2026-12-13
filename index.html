@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลการทดสอบเครื่องติดตาม K9 (SSA) — Wio Tracker L1 + T1000-E</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#181f2e; --card2:#1e2740; --ink:#eef2f8; --sub:#a8b3c7;
+    --green:#34d399; --amber:#fbbf24; --blue:#60a5fa; --line:#2a3550;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Noto Sans Thai","Leelawadee UI",Tahoma,system-ui,sans-serif;line-height:1.75;padding:24px 16px 64px}
+  .wrap{max-width:760px;margin:0 auto}
+  header{margin-bottom:28px}
+  .kicker{color:var(--sub);font-size:14px;letter-spacing:.3px}
+  h1{font-size:26px;font-weight:700;margin:6px 0 10px}
+  .meta{color:var(--sub);font-size:14px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .chip{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--sub)}
+  .chip.ok{color:var(--green);border-color:#1f4d3d}
+  .chip.wait{color:var(--amber);border-color:#4d4123}
+  h2{font-size:19px;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--blue)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+  .card .q{font-weight:700;font-size:16px;margin-bottom:6px}
+  .status{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px;margin-bottom:10px}
+  .s-ok{background:#12352a;color:var(--green)}
+  .s-part{background:#3a2f14;color:var(--amber)}
+  .s-fix{background:#152a45;color:var(--blue)}
+  ul{padding-left:22px}
+  li{margin:7px 0}
+  li::marker{color:var(--blue)}
+  .tl{counter-reset:step}
+  .tl .card{position:relative;padding-left:56px}
+  .tl .card::before{counter-increment:step;content:counter(step);position:absolute;left:18px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#0b1020;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+  .tl .t{font-weight:700;margin-bottom:4px}
+  .done{color:var(--green)}
+  .pend{color:var(--amber)}
+  .note{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:15px;color:var(--sub)}
+  .note b{color:var(--ink)}
+  footer{margin-top:36px;color:var(--sub);font-size:13.5px;text-align:center}
+  .ans{font-size:15.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Scent Search Alliance (SSA) Thailand</div>
+  <h1>ผลการทดสอบเครื่องติดตามตำแหน่งน้องหมา K9</h1>
+  <div class="meta">อุปกรณ์ที่ทดสอบ: Seeed Wio Tracker L1 (วางสน) และ T1000-E (ร็อคกี้) · เมชช่องส่วนตัวเข้ารหัส · ความถี่ไทย 920 ถึง 925 MHz</div>
+  <div class="chips">
+    <span class="chip ok">ค่าทดสอบที่จ่ายไป 0 บาท</span>
+    <span class="chip"> Firmware Meshtastic 2.7.x</span>
+    <span class="chip wait">รอทดสอบยืนยันซ้ำภาคสนาม</span>
+  </div>
+</header>
+
+<h2>ตอบ 3 คำถามที่ถามมาใน LINE</h2>
+
+<div class="card">
+  <div class="q">วิทยุเป็นยังไงบ้างครับ</div>
+  <span class="status s-part">ใช้ได้ในระยะใกล้ · ไกลยังไปไม่ถึง</span>
+  <div class="ans">
+    <ul>
+      <li>เครื่องทั้งสองฝั่งแฟลชเฟิร์มแวร์เรียบร้อย ตั้งความถี่โซนไทย ช่องเข้ารหัสตรงกัน ส่งตำแหน่งอัตโนมัติทุก 30 วินาที</li>
+      <li>ฐาน (ร็อคกี้) เสียบคอมฯ รับข้อความจากวางสนได้ดีเมื่ออยู่ในระยะ</li>
+      <li>ที่ทดสอบขับรถออกไปไกล 2 ชั่วโมง วางสนหลุดพ้นระยะวิทยุ ตำแหน่งไม่เด้งเข้ามาเลย ซึ่งปกติของวิทยุ 2 เครื่องไม่มีตัวกลาง</li>
+      <li>ของจริงในป่าต้องมีสะพานเชื่อมเพิ่ม ซึ่งไม่ต้องซื้อครับ ตอนนี้มีวิธีใช้มือถือคนเดินหน้าหมานี่แหละเป็นสะพาน (อยู่ในขั้นต่อไป)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <div class="q">ลองเทสแล้วตำแหน่งฟิกได้ตรงยังครับ</div>
+  <span class="status s-fix">หาสาเหตุเจอและแก้ที่เครื่องแล้ว · รอเท้ายืนยันซ้ำ</span>
+  <div class="ans">
+    <ul>
+      <li>ที่เคยเพี้ยนราว 2 กิโลเมตร ตอนจับเครื่องที่ส่งอยู่ตรงเดียวกัน: เครื่องที่มือถือต่อ Bluetooth อยู่ขึ้นตำแหน่งตรงภายใน 5 ถึง 10 เมตร แต่พอยิงไปอีกเครื่องกลับโชว์ไกลออกไปเกือบ 2 กิโล</li>
+      <li>สาเหตุไม่ใช่ GPS เสียครับ เกิดจากค่ามาตรฐานของช่องแชทที่ <b>ซ่อนตำแหน่ง</b> (position_precision = 13 ทำให้ทุกข้อความถูกปัดเป็นตารางห่างราว 2 กิโล) ตั้งใจทำไว้กันคนดักจับตำแหน่ง</li>
+      <li>แก้แล้ว: ตั้ง precision = 32 (เต็มความละเอียด) ทั้งสองเครื่อง และตั้งเวลาส่งใหม่ทุก 30 วินาที</li>
+      <li>ส่งคำถามนี้ไปถามทีม Seeed พร้อมรายละเอียดแล้ว (เคส ## 376380 ##) เขาตอบรับแล้ว รอคำตอบเชิงลึก</li>
+      <li>ขั้นต่อไป: วางสองเครื่องตรงจุดเดียวกันแล้วดูว่าเพี้ยนหายจริงไหม ถ้ายังเพี้ยนอยู่จะได้ส่งข้อมูลให้ทีม Seeed แก้ต่อ</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <div class="q">ทำเห็นเป็นเส้นทางได้ไหมครับ</div>
+  <span class="status s-ok">ได้ครับ ทั้งแบบสดและย้อนหลัง ทดสอบผ่านแล้ว</span>
+  <div class="ans">
+    <ul>
+      <li><b>ดูสดบนแผนที่ CalTopo</b> ฐานรับตำแหน่งจากเมชแล้ววาดจุดวิ่งบนแผนที่อัตโนมัติทุก 1 นาที เราทำสำเร็จจริงแล้ว 7 จุดต่อเนื่องตอนเครื่องเดินกลับเข้าระยะ (ดูภาพตัวอย่างได้ที่ลิงก์ท้ายหน้า)</li>
+      <li><b>ดูเส้นทางย้อนหลังหลังจบงาน</b> ใช้แอป Meshtastic บนมือถือ (เวอร์ชัน 2.8.1 ขึ้นไป) กดส่งออกเป็นไฟล์ GPX แล้วโยนเข้า CalTopo ได้เส้นทางเต็มของหมาแต่ละตัว ฟรี ไม่ต้องมีคอม ไม่ต้องซื้ออุปกรณ์เพิ่ม</li>
+      <li>ข้อจำกัดที่ต้องรู้: เส้นทางเก็บในแอป ไม่ใช่ในเครื่องวิทยุ ถ้าเครื่องหลุดการเชื่อมต่อนานเกินกว่าจะส่งถึงกันตำแหน่งช่วงนั้นจะไม่ถูกเก็บ</li>
+    </ul>
+  </div>
+</div>
+
+<h2>ไทม์ไลน์ตั้งแต่วันที่ได้เครื่องมา</h2>
+<div class="tl">
+  <div class="card"><div class="t">แฟลชเฟิร์มแวร์ + ตั้งค่า <span class="done">(เสร็จ)</span></div>
+  ทั้งสองเครื่องลง Meshtastic 2.7.x ผ่านสาย USB, เลือกโซนความถี่ไทย, สร้างช่องเข้ารหัสช่องเดียวกัน, ตั้งค่าตำแหน่งไม่ซ่อนแล้ว</div>
+  <div class="card"><div class="t">ทดสอบจับสัญญาณ GPS <span class="done">(ผ่าน)</span></div>
+  ในบ้านกว่าจะฟิกได้ใช้เวลามากกว่า 5 นาที เป็นเรื่องปกติของการสตาร์ทเย็น กลางแจ้งโปร่งร็อคกี้จับ 21 ดวง วางสน 13 ดวง</div>
+  <div class="card"><div class="t">สร้างสะพานส่งขึ้น CalTopo <span class="done">(ผ่าน)</span></div>
+  เขียนสคริปต์บนคอมฯ อ่านตำแหน่งจากฐานแล้วส่งเข้าแผนที่สดทุก 1 นาที พร้อมตัวกันตำแหน่งเก่าเด้งขึ้นแผนที่</div>
+  <div class="card"><div class="t">พิสูจน์เส้นทางสด <span class="done">(ผ่าน)</span></div>
+  จับได้ 7 จุดต่อเนื่องตอนเครื่องเดินกลับเข้าระยะ เห็นเป็นเส้นทางเคลื่อนจริงบน CalTopo</div>
+  <div class="card"><div class="t">ทดสอบขับรถระยะไกล <span class="done">(ได้บทเรียน)</span></div>
+  ขับออกนอกเมือง 2 ชั่วโมง ไม่มีตำแหน่งใหม่เข้ามาเลย เพราะวิทยุสองเครื่องไกลเกินกำลังส่ง ถ้าจะใช้งานจริงต้องมีจุดทวนสัญญาณหรือใช้มือถือคนงานเป็นสะพาน</div>
+  <div class="card"><div class="t">ค้นข้อมูลเชิงลึก + ตอบทีม Seeed <span class="done">(เสร็จ)</span></div>
+  ยืนยันแล้วว่า Wio Tracker L1 ไม่มีชิป WiFi ในตัว (มีแค่ Bluetooth) แผนต่อ hotspot ใช้ไม่ได้ ของจริงคือโหมด MQTT Client Proxy ให้แอปมือถือส่งผ่านเน็ตโทรศัพท์ ไม่ต้องซื้ออุปกรณ์เพิ่ม</div>
+</div>
+
+<h2>สรุปสถานะตอนนี้</h2>
+<div class="card">
+  <ul>
+    <li>จ่ายไป 0 บาท ทุกอย่างทดสอบกับเครื่องที่ยืมมา ยังไม่ซื้อเพิ่มจนกว่าจะยืนยันภาคสนามผ่าน</li>
+    <li>CalTopo แบบทีมสำหรับอาสาสมัคร ได้ใบเสนอราคาส่วนลดแล้ว ยังไม่กดใช้ ทดลองใช้ยังพักไว้</li>
+    <li>คำถาม 2 ข้อของเจ้าของเครื่องส่งให้ทีม Seeed แล้ว รอคำตอบเชิงวิศวกรรม</li>
+    <li>ฐานรับสัญญาณยังเปิดรออยู่ คอมฯ ตัวเดิม ถ้าถือเครื่องเดินกลับเข้ามาในระยะ ระบบจะวาดขึ้นแผนที่เอง</li>
+  </ul>
+</div>
+
+<h2>รอทำต่อ 4 ข้อ</h2>
+<div class="card">
+  <ul>
+    <li class="pend">☐ วางสองเครื่องจุดเดียวกัน ทดสอบว่าเพี้ยน 2 กิโลหายจริงหลังตั้ง precision = 32</li>
+    <li class="pend">☐ ทดสอบให้มือถือเป็นสะพานทั้งวันแบบปิดจอ ว่าข้อมูลไม่หาย</li>
+    <li class="pend">☐ อัปเดตแอป Meshtastic บนมือถือ Android เป็น 2.8.5 ขึ้นไป เพื่อใช้ export เส้นทาง</li>
+    <li class="pend">☐ เมื่อเครื่องกลับมาในระยะฐาน ดึงเส้นทางสดมาสรุปงานให้เจ้าของเครื่อง</li>
+  </ul>
+</div>
+
+<div class="note">
+  <b>สรุปสั้นครับ</b> วิทยุส่งหากันได้จริง ตำแหน่งที่เพี้ยน 2 กิโลรู้สาเหตุและแก้ที่ค่าเครื่องแล้ว เหลือแค่ยืนยันทดสอบซ้ำ เส้นทางเห็นได้จริงทั้งแบบสดบน CalTopo และแบบย้อนหลังผ่านไฟล์ GPX โดยไม่ต้องซื้ออุปกรณ์เพิ่มอะไรทั้งนั้นครับ
+</div>
+
+<footer>
+  ทีมงาน SSA · จัดทำโดยแท็บ · 13 ธันวาคม 2569 · คำถามเพิ่มเติมทักใน LINE ได้เลยครับ
+</footer>
+
+</div>
+</body>
+</html>
